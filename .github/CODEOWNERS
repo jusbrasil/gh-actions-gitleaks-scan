@@ -1,0 +1,3 @@
+# Time dono do repositório (auditoria de CODEOWNERS 2026-12).
+# Cada linha: padrão de arquivo seguido de um ou mais donos.
+*       @jusbrasil/security
